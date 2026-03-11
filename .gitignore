@@ -1,0 +1,33 @@
+# --- Environment & Credentials ---
+# Never commit your database credentials
+.env
+config.local.php
+db_config.php
+
+# --- Dependencies ---
+# Third-party libraries should be installed via Composer locally
+/vendor/
+
+# --- Database Artifacts ---
+# Local SQL dumps or exports
+
+*.sqlite
+
+# --- Application Logs & Cache ---
+*.log
+/logs/
+/cache/
+/tmp/
+
+# --- OS & IDE Files ---
+# Common IDE/Editor settings
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# System-specific files
+.DS_Store
+Thumbs.db
+deploy_ec2
+apache-config
